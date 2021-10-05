@@ -38,7 +38,7 @@ Run ```!bookloan [amount]``` to book a new loan:
 
 ![!bookloan](https://user-images.githubusercontent.com/1410481/135968603-6b2280c9-d821-48e9-b77f-0d51606688b5.png)
 
-Each user can only have one active loan at a time. The active loan must be paid off before a new loan can be opened. The minimum loan amount is 100 BillBucks. The maximum loan amount available to a given user depends on that user's credit limit, which (along with the interest rate) depends on the user's credit score.
+Each user can only have one active loan at a time. The active loan must be paid off before a new loan can be opened. The minimum loan amount is 100 BillyBucks. The maximum loan amount available to a given user depends on that user's credit limit, which (along with the interest rate) depends on the user's credit score.
 
 ## Making a Payment on a Loan
 Run ```!payloan [amount]``` to make a payment toward your active loan:
@@ -47,7 +47,7 @@ Run ```!payloan [amount]``` to make a payment toward your active loan:
 
 The minimum valid payment amount is 10% of the original balance. Payments are due weekly, with the first payment due one week after the loan is opened.
 
-Making a payment will push the next due date one week into the future. Payments will also increase the user's credit score as long as they are not made too frequently (every 3 days). Paying off a loan completely will also increase the user's credit score, especially for larger, longer-term loans with greater interest accrual.
+Making a payment will push the next due date one week into the future. Payments will also increase the user's credit score as long as they are not made too frequently (every three days at minimum). Paying off a loan completely will also increase the user's credit score proportionally to the amount of interest paid, as long as the loan has been open for at least one week with no more than one late payment penalty.
 
 If the due date is missed, a penalty will be added to the outstanding balance of the loan in the amount of 5% of the original balance, and the user's credit score will be decreased.
 
