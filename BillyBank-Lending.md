@@ -49,7 +49,7 @@ The minimum valid payment amount is 10% of the original balance. Payments are du
 
 Making a payment will push the next due date one week into the future. Payments will also increase the user's credit score as long as they are not made too frequently (every three days at minimum). Paying off a loan completely will also increase the user's credit score proportionally to the amount of interest paid, as long as the loan has been open for at least one week with no more than one late payment penalty.
 
-If the due date is missed, a penalty will be added to the outstanding balance of the loan in the amount of 5% of the original balance, and the user's credit score will be decreased.
+If a due date is missed, a penalty will be added to the outstanding balance of the loan in the amount of 5% of the original balance, and the user's credit score will be decreased.
 
 ## Viewing Active Loan Information
 Run ```!loan``` to view information about your active loan:
