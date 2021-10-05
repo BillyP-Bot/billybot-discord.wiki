@@ -4,7 +4,12 @@ Welcome to the official documentation for BillyBank Lending, your new favorite L
 > _"We have to work exponentially, not linearly!"_ - BillyP, 2020
 
 ## Table of Contents
-
+  * [Loan Commands Quick Reference](#loan-commands-quick-reference)
+  * [Credit Score](#credit-score)
+  * [Booking a Loan](#booking-a-loan)
+  * [Viewing Active Loan Information](#viewing-active-loan-information)
+  * [Making a Payment on a Loan](#making-a-payment-on-a-loan)
+  * [Interest Accrual](#interest-accrual)
 
 ## Loan Commands Quick Reference
 
