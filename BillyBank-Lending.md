@@ -20,6 +20,8 @@ Run ```!creditscore``` to view your current credit score, rating, interest rate,
 | 350 - 449          | Poor          | 4%            | 1000         |
 | 300 - 349          | Very Poor     | 5%            | 500          |
 
+![!creditscore](https://user-images.githubusercontent.com/1410481/135956739-30408342-1666-4598-a111-80d63f756eda.png)
+
 ## Booking a Loan
 Run ```!bookloan [amount]``` to book a new loan. Each user can only have one active loan at a time. The active loan must be paid off before a new loan can be opened. The maximum loan amount available to a given user depends on that user's credit limit, which (along with the interest rate) depends on the user's credit score.
 
