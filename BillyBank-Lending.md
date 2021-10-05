@@ -54,7 +54,7 @@ If the due date is missed, a penalty will be added to the outstanding balance of
 ## Viewing Active Loan Information
 Run ```!loan``` to view information about your active loan:
 
-![!loan](https://user-images.githubusercontent.com/1410481/135957030-ec26775b-40c8-4feb-9283-43f6693b3964.png)
+![!loan](https://user-images.githubusercontent.com/1410481/135968745-7ae8f87b-4673-4df1-85af-3356414e5438.png)
 
 ## Interest Accrual
 Interest accrues weekly, with the first accrual date set to one week after the loan is opened. The current loan balance is multiplied by the interest rate, and the result is added back to the current loan balance.
