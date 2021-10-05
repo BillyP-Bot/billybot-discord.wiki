@@ -36,14 +36,14 @@ All users start with a "Neutral" credit score of 500. Making on-time payments an
 ## Booking a Loan
 Run ```!bookloan [amount]``` to book a new loan:
 
-![!bookloan](https://user-images.githubusercontent.com/1410481/135956866-f36fb831-0b9f-49eb-af9b-a2e9400935d6.png)
+![!bookloan](https://user-images.githubusercontent.com/1410481/135968603-6b2280c9-d821-48e9-b77f-0d51606688b5.png)
 
 Each user can only have one active loan at a time. The active loan must be paid off before a new loan can be opened. The maximum loan amount available to a given user depends on that user's credit limit, which (along with the interest rate) depends on the user's credit score.
 
 ## Making a Payment on a Loan
 Run ```!payloan [amount]``` to make a payment toward your active loan:
 
-![!payloan](https://user-images.githubusercontent.com/1410481/135957162-53a3f755-3806-4fd6-8acd-698e0dbac9cc.png)
+![!payloan](https://user-images.githubusercontent.com/1410481/135968665-9011496b-3324-45fb-b453-e7cfb75dcdeb.png)
 
 The minimum valid payment amount is 10% of the original balance. Payments are due weekly, with the first payment due one week after the loan is opened.
 
