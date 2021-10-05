@@ -38,7 +38,7 @@ Run ```!bookloan [amount]``` to book a new loan:
 
 ![!bookloan](https://user-images.githubusercontent.com/1410481/135968603-6b2280c9-d821-48e9-b77f-0d51606688b5.png)
 
-Each user can only have one active loan at a time. The active loan must be paid off before a new loan can be opened. The maximum loan amount available to a given user depends on that user's credit limit, which (along with the interest rate) depends on the user's credit score.
+Each user can only have one active loan at a time. The active loan must be paid off before a new loan can be opened. The minimum loan amount is 100 BillBucks. The maximum loan amount available to a given user depends on that user's credit limit, which (along with the interest rate) depends on the user's credit score.
 
 ## Making a Payment on a Loan
 Run ```!payloan [amount]``` to make a payment toward your active loan:
