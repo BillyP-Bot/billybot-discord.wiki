@@ -9,6 +9,8 @@ Welcome to the official documentation for BillyBank Lending, your new favorite L
 ## Loan Commands Quick Reference
 
 ## Credit Score
+![!creditscore](https://user-images.githubusercontent.com/1410481/135956739-30408342-1666-4598-a111-80d63f756eda.png)
+
 Run ```!creditscore``` to view your current credit score, rating, interest rate, and credit limit. All users start with a "Neutral" credit score of 500. Making on-time payments and paying off a loan will increase your credit score, while missing payment due dates will decrease your credit score. A higher credit score will give you a better interest rate and a higher credit limit:
 
 | Credit Score Range | Credit Rating | Interest Rate | Credit Limit |
@@ -20,15 +22,19 @@ Run ```!creditscore``` to view your current credit score, rating, interest rate,
 | 350 - 449          | Poor          | 4%            | 1000         |
 | 300 - 349          | Very Poor     | 5%            | 500          |
 
-![!creditscore](https://user-images.githubusercontent.com/1410481/135956739-30408342-1666-4598-a111-80d63f756eda.png)
-
 ## Booking a Loan
+![!bookloan](https://user-images.githubusercontent.com/1410481/135956866-f36fb831-0b9f-49eb-af9b-a2e9400935d6.png)
+
 Run ```!bookloan [amount]``` to book a new loan. Each user can only have one active loan at a time. The active loan must be paid off before a new loan can be opened. The maximum loan amount available to a given user depends on that user's credit limit, which (along with the interest rate) depends on the user's credit score.
 
 ## Viewing Active Loan Information
+![!loan](https://user-images.githubusercontent.com/1410481/135957030-ec26775b-40c8-4feb-9283-43f6693b3964.png)
+
 Run ```!loan``` to view information about your active loan.
 
 ## Making a Payment on a Loan
+![!payloan](https://user-images.githubusercontent.com/1410481/135957162-53a3f755-3806-4fd6-8acd-698e0dbac9cc.png)
+
 Run ```!payloan [amount]``` to make a payment toward your active loan. The minimum valid payment amount is 10% of the original balance. Payments are due weekly, with the first payment due one week after the loan is opened.
 
 Making a payment will push the next due date one week into the future. Payments will also increase the user's credit score as long as they are not made too frequently (every 3 days). Paying off a loan completely will also increase the user's credit score, especially for larger, longer-term loans with greater interest accrual.
@@ -36,4 +42,4 @@ Making a payment will push the next due date one week into the future. Payments 
 If the due date is missed, a penalty will be added to the outstanding balance of the loan in the amount of 5% of the original balance, and the user's credit score will be decreased.
 
 ## Interest Accrual
-
+Interest accrues weekly, with the first accrual date set to one week after the loan is opened. The current loan balance is multiplied by the interest rate, and the result is added back to the current loan balance.
